@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube 2x",
+  "version": "1.0",
+  "description": "Sets YouTube video playback rate to 2x",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
